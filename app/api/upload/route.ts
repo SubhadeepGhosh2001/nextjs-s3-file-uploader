@@ -10,7 +10,7 @@ const s3 = new AWS.S3({
 export async function POST(req: NextRequest) {
   const formData = await req.formData();
   const file = formData.get('file') as File;
-  const buffer = Buffer.from(await file.arrayBuffer());
+  const buffer = Buffer.from(await file.arrayBuffer()); 
   const params = {
     Bucket: process.env.AWS_BUCKET_NAME!,
     Key: `uploads/${Date.now()}-${file.name}`,
