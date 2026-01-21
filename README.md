@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js S3 File Uploader
 
-## Getting Started
+A web application built with **Next.js** that allows users to upload files directly to an **AWS S3 bucket** using the **AWS SDK**.  
+This project demonstrates secure file uploads, server-side handling, and cloud storage integration.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Upload files from a web interface
+- Store files securely in AWS S3
+- Uses AWS SDK for S3 operations
+- Server-side upload handling with Next.js
+- Clean and minimal UI
+- Ready to extend (file listing, delete, permissions)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠 Tech Stack
 
-## Learn More
+- **Frontend:** Next.js (React)
+- **Backend:** Next.js API Routes
+- **Cloud Storage:** AWS S3
+- **SDK:** AWS SDK for JavaScript
+- **Language:** JavaScript / TypeScript
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ⚙️ Prerequisites
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Before running the project, make sure you have:
 
-## Deploy on Vercel
+- Node.js (v18+ recommended)
+- An AWS account
+- An S3 bucket created
+- AWS Access Key & Secret Key
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔐 Environment Variables
+
+Create a `.env.local` file in the root directory:
+
+```env
+AWS_ACCESS_KEY_ID=your_access_key
+AWS_SECRET_ACCESS_KEY=your_secret_key
+AWS_REGION=your_region
+AWS_S3_BUCKET_NAME=your_bucket_name
